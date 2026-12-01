@@ -354,7 +354,7 @@ window.ACADEMY_DATA={
     }
    ],
    "verified": true,
-   "verifiedAt": "2026-12-01T16:23:30"
+   "verifiedAt": "2026-12-01T17:17:36"
   },
   {
    "id": "seerah-sirgani",
@@ -955,7 +955,7 @@ window.ACADEMY_DATA={
     }
    ],
    "verified": true,
-   "verifiedAt": "2026-12-01T16:23:32"
+   "verifiedAt": "2026-12-01T17:17:39"
   },
   {
    "id": "tafsir-juz-amma",
@@ -1452,7 +1452,7 @@ window.ACADEMY_DATA={
     }
    ],
    "verified": true,
-   "verifiedAt": "2026-12-01T16:23:35"
+   "verifiedAt": "2026-12-01T17:17:42"
   },
   {
    "id": "aqeedah-osaimi",
@@ -1672,7 +1672,7 @@ window.ACADEMY_DATA={
     }
    ],
    "verified": true,
-   "verifiedAt": "2026-12-01T16:23:36"
+   "verifiedAt": "2026-12-01T17:17:43"
   },
   {
    "id": "fiqh-umdat",
@@ -2496,7 +2496,7 @@ window.ACADEMY_DATA={
     }
    ],
    "verified": true,
-   "verifiedAt": "2026-12-01T16:23:40"
+   "verifiedAt": "2026-12-01T17:17:47"
   },
   {
    "id": "hadith-arbaeen",
@@ -2963,7 +2963,7 @@ window.ACADEMY_DATA={
     }
    ],
    "verified": true,
-   "verifiedAt": "2026-12-01T16:23:42"
+   "verifiedAt": "2026-12-01T17:17:49"
   },
   {
    "id": "manners-arbaeen",
