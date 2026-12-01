@@ -3,7 +3,7 @@
 <script>
 (async function(){
 var SB='https://bkchgimuzcihcrfgkonl.supabase.co/storage/v1/object/public/muslimlife/';
-var G=[['d',10,51],['q',14,11]];
+var G=[['d',10,61],['q',14,11]];
 function load(t){return new Promise(function(r){var s=document.createElement('script');s.textContent=t;document.head.appendChild(s);r();});}
 async function get(g,i){try{var r=await fetch(SB+(g[2]+i)+'-'+g[0]+i+'.txt');if(r.ok)return await r.text();}catch(e){}return await (await fetch((g[0]=='d'?'x':'')+g[0]+i+'.txt')).text();}
 try{
