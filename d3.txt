@@ -1,4 +1,190 @@
-مكية.",
+ed": null,
+    "duration": null,
+    "status": "working",
+    "lastChecked": "2026-12-01T17:17:41",
+    "statusNote": "تم التحقق عبر YouTube oEmbed"
+   },
+   "intro": "سورة القدر تتحدث عن ليلة القدر وأنها خير من ألف شهر.",
+   "focus": "تتبّع موضوع السورة: نزول القرآن وفضل ليلة القدر.",
+   "terms": [
+    "التفسير",
+    "ليلة القدر",
+    "سورة القدر"
+   ],
+   "points": [
+    "عدد آيات سورة القدر: 5.",
+    "السورة مكية.",
+    "سورة القدر تتحدث عن ليلة القدر وأنها خير من ألف شهر."
+   ],
+   "reflect": "ما الرسالة التي تأخذها لنفسك من سورة القدر؟",
+   "quiz": [
+    {
+     "q": "كم عدد آيات سورة القدر؟",
+     "options": [
+      "3",
+      "15",
+      "5",
+      "8"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "سورة القدر:",
+     "options": [
+      "مكية",
+      "لا يُعرف",
+      "مدنية",
+      "لا مكية ولا مدنية"
+     ],
+     "answer": 0
+    }
+   ],
+   "reading": "للتوسع: «تفسير السعدي» (تيسير الكريم الرحمن) أو «تفسير ابن كثير»."
+  },
+  {
+   "id": "tafsir-l22",
+   "courseId": "tafsir-juz-amma",
+   "module": 5,
+   "number": 22,
+   "title": "22 - تفسير سورة البينة - مفاتح الطلب - عثمان الخميس",
+   "video": {
+    "originalTitle": "22 - تفسير سورة البينة - مفاتح الطلب - عثمان الخميس",
+    "id": "o61T7fXnDSQ",
+    "url": "https://www.youtube.com/watch?v=o61T7fXnDSQ",
+    "channel": "Dr. Othman Alkamees - الشيخ الدكتور عثمان الخميس",
+    "channelUrl": "https://www.youtube.com/@othmanalkamees",
+    "speaker": "Dr. Othman Alkamees - الشيخ الدكتور عثمان الخميس",
+    "language": "العربية",
+    "published": null,
+    "duration": null,
+    "status": "working",
+    "lastChecked": "2026-12-01T17:17:41",
+    "statusNote": "تم التحقق عبر YouTube oEmbed"
+   },
+   "intro": "سورة البينة تتحدث عن أهل الكتاب والمشركين وعن خير البرية.",
+   "focus": "تتبّع موضوع السورة: البيان والإخلاص وجزاء المؤمنين.",
+   "terms": [
+    "التفسير",
+    "البينة",
+    "سورة البينة"
+   ],
+   "points": [
+    "عدد آيات سورة البينة: 8.",
+    "السورة مدنية.",
+    "سورة البينة تتحدث عن أهل الكتاب والمشركين وعن خير البرية."
+   ],
+   "reflect": "ما الرسالة التي تأخذها لنفسك من سورة البينة؟",
+   "quiz": [
+    {
+     "q": "كم عدد آيات سورة البينة؟",
+     "options": [
+      "18",
+      "8",
+      "6",
+      "11"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "سورة البينة:",
+     "options": [
+      "مدنية",
+      "لا يُعرف",
+      "لا مكية ولا مدنية",
+      "مكية"
+     ],
+     "answer": 0
+    }
+   ],
+   "reading": "للتوسع: «تفسير السعدي» (تيسير الكريم الرحمن) أو «تفسير ابن كثير»."
+  },
+  {
+   "id": "tafsir-l23",
+   "courseId": "tafsir-juz-amma",
+   "module": 5,
+   "number": 23,
+   "title": "23 - تفسير سورة الزلزلة - مفاتح الطلب - عثمان الخميس",
+   "video": {
+    "originalTitle": "23 - تفسير سورة الزلزلة - مفاتح الطلب - عثمان الخميس",
+    "id": "f7HPPlZM--g",
+    "url": "https://www.youtube.com/watch?v=f7HPPlZM--g",
+    "channel": "Dr. Othman Alkamees - الشيخ الدكتور عثمان الخميس",
+    "channelUrl": "https://www.youtube.com/@othmanalkamees",
+    "speaker": "Dr. Othman Alkamees - الشيخ الدكتور عثمان الخميس",
+    "language": "العربية",
+    "published": null,
+    "duration": null,
+    "status": "working",
+    "lastChecked": "2026-12-01T17:17:41",
+    "statusNote": "تم التحقق عبر YouTube oEmbed"
+   },
+   "intro": "سورة الزلزلة تصف زلزلة الأرض ووزن الأعمال: ﴿فَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ﴾.",
+   "focus": "تتبّع موضوع السورة: البعث والحساب على الصغير والكبير.",
+   "terms": [
+    "التفسير",
+    "مثقال ذرة",
+    "سورة الزلزلة"
+   ],
+   "points": [
+    "عدد آيات سورة الزلزلة: 8.",
+    "السورة مدنية.",
+    "سورة الزلزلة تصف زلزلة الأرض ووزن الأعمال: ﴿فَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ﴾."
+   ],
+   "reflect": "ما الرسالة التي تأخذها لنفسك من سورة الزلزلة؟",
+   "quiz": [
+    {
+     "q": "كم عدد آيات سورة الزلزلة؟",
+     "options": [
+      "8",
+      "11",
+      "18",
+      "6"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "سورة الزلزلة:",
+     "options": [
+      "مدنية",
+      "لا مكية ولا مدنية",
+      "لا يُعرف",
+      "مكية"
+     ],
+     "answer": 0
+    }
+   ],
+   "reading": "للتوسع: «تفسير السعدي» (تيسير الكريم الرحمن) أو «تفسير ابن كثير»."
+  },
+  {
+   "id": "tafsir-l24",
+   "courseId": "tafsir-juz-amma",
+   "module": 5,
+   "number": 24,
+   "title": "24 - تفسير سورة العاديات - مفاتح الطلب - عثمان الخميس",
+   "video": {
+    "originalTitle": "24 - تفسير سورة العاديات - مفاتح الطلب - عثمان الخميس",
+    "id": "cQCpJoitjSM",
+    "url": "https://www.youtube.com/watch?v=cQCpJoitjSM",
+    "channel": "Dr. Othman Alkamees - الشيخ الدكتور عثمان الخميس",
+    "channelUrl": "https://www.youtube.com/@othmanalkamees",
+    "speaker": "Dr. Othman Alkamees - الشيخ الدكتور عثمان الخميس",
+    "language": "العربية",
+    "published": null,
+    "duration": null,
+    "status": "working",
+    "lastChecked": "2026-12-01T17:17:41",
+    "statusNote": "تم التحقق عبر YouTube oEmbed"
+   },
+   "intro": "سورة العاديات تقسم بالخيل العاديات وتبيّن جحود الإنسان لربه.",
+   "focus": "تتبّع موضوع السورة: كنود الإنسان والحساب.",
+   "terms": [
+    "التفسير",
+    "الخيل العاديات",
+    "سورة العاديات"
+   ],
+   "points": [
+    "عدد آيات سورة العاديات: 11.",
+    "السورة مكية.",
     "سورة العاديات تقسم بالخيل العاديات وتبيّن جحود الإنسان لربه."
    ],
    "reflect": "ما الرسالة التي تأخذها لنفسك من سورة العاديات؟",
@@ -43,7 +229,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:34",
+    "lastChecked": "2026-12-01T17:17:41",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة القارعة تصف يوم القيامة ووزن الأعمال.",
@@ -100,7 +286,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:34",
+    "lastChecked": "2026-12-01T17:17:41",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة التكاثر تحذر من الانشغال بالتفاخر بالمال والكثرة.",
@@ -157,7 +343,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:34",
+    "lastChecked": "2026-12-01T17:17:41",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة العصر تبيّن أن الإنسان في خسر إلا من آمن وعمل صالحًا وتواصى بالحق والصبر.",
@@ -214,7 +400,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:34",
+    "lastChecked": "2026-12-01T17:17:41",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة الهمزة تتوعد الهمّاز اللمّاز الذي يجمع المال.",
@@ -271,7 +457,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:34",
+    "lastChecked": "2026-12-01T17:17:41",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة الفيل تذكّر بقصة أصحاب الفيل وحماية الله لبيته.",
@@ -328,7 +514,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:34",
+    "lastChecked": "2026-12-01T17:17:41",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة قريش تذكّر بنعمة الله على قريش في رحلة الشتاء والصيف وتأمرهم بعبادة رب البيت.",
@@ -385,7 +571,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:34",
+    "lastChecked": "2026-12-01T17:17:42",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة الماعون تذم المكذب بالدين الذي يدفع اليتيم ويراءي ويمنع الماعون.",
@@ -442,7 +628,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:34",
+    "lastChecked": "2026-12-01T17:17:42",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة الكوثر أقصر سور القرآن وفيها: ﴿إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ﴾.",
@@ -499,7 +685,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:34",
+    "lastChecked": "2026-12-01T17:17:42",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة الكافرون فيها البراءة من الشرك: ﴿لَكُمْ دِينُكُمْ وَلِيَ دِينِ﴾.",
@@ -556,7 +742,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:35",
+    "lastChecked": "2026-12-01T17:17:42",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة النصر تبشّر بنصر الله وفتح مكة وتأمر بالتسبيح والاستغفار.",
@@ -613,7 +799,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:35",
+    "lastChecked": "2026-12-01T17:17:42",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة المسد تتحدث عن أبي لهب وامرأته وعاقبتهما.",
@@ -670,7 +856,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:35",
+    "lastChecked": "2026-12-01T17:17:42",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة الإخلاص في توحيد الله: ﴿قُلْ هُوَ اللَّهُ أَحَدٌ﴾.",
@@ -727,7 +913,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:35",
+    "lastChecked": "2026-12-01T17:17:42",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة الفلق فيها الاستعاذة برب الفلق من الشرور.",
@@ -784,7 +970,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:35",
+    "lastChecked": "2026-12-01T17:17:42",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة الناس فيها الاستعاذة برب الناس من الوسواس الخناس.",
@@ -841,7 +1027,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:35",
+    "lastChecked": "2026-12-01T17:17:42",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "المجلس الأول من شرح كتاب «ثلاثة الأصول وأدلتها» للشيخ محمد بن عبد الوهاب.",
@@ -899,7 +1085,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:35",
+    "lastChecked": "2026-12-01T17:17:42",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "المجلس الثاني من شرح «ثلاثة الأصول وأدلتها».",
@@ -956,7 +1142,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:35",
+    "lastChecked": "2026-12-01T17:17:42",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "شرح كتاب «القواعد الأربع» للشيخ محمد بن عبد الوهاب في التوحيد ونقيضه الشرك.",
@@ -1013,7 +1199,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:35",
+    "lastChecked": "2026-12-01T17:17:42",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "المجلس الأول من شرح «فضل الإسلام» للشيخ محمد بن عبد الوهاب.",
@@ -1068,7 +1254,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:35",
+    "lastChecked": "2026-12-01T17:17:42",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "المجلس الثاني من شرح «فضل الإسلام».",
@@ -1123,7 +1309,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:35",
+    "lastChecked": "2026-12-01T17:17:43",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "المجلس الأول من شرح «كتاب التوحيد».",
@@ -1179,7 +1365,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:35",
+    "lastChecked": "2026-12-01T17:17:43",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "المجلس الثاني من شرح «كتاب التوحيد».",
@@ -1234,7 +1420,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:36",
+    "lastChecked": "2026-12-01T17:17:43",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "المجلس الثالث من شرح «كتاب التوحيد».",
@@ -1290,7 +1476,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:36",
+    "lastChecked": "2026-12-01T17:17:43",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "المجلس الرابع من شرح «كتاب التوحيد».",
@@ -1345,7 +1531,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:36",
+    "lastChecked": "2026-12-01T17:17:43",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "المجلس الخامس من شرح «كتاب التوحيد».",
@@ -1400,7 +1586,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:36",
+    "lastChecked": "2026-12-01T17:17:43",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "المجلس السادس من شرح «كتاب التوحيد».",
@@ -1455,7 +1641,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:36",
+    "lastChecked": "2026-12-01T17:17:43",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "شرح «كشف الشبهات» للشيخ محمد بن عبد الوهاب.",
@@ -1511,7 +1697,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:36",
+    "lastChecked": "2026-12-01T17:17:43",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "المجلس الأول من شرح «العقيدة الواسطية» لشيخ الإسلام ابن تيمية.",
@@ -1568,7 +1754,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:36",
+    "lastChecked": "2026-12-01T17:17:43",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "المجلس الثاني من شرح «العقيدة الواسطية».",
@@ -1624,7 +1810,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:36",
+    "lastChecked": "2026-12-01T17:17:43",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "المجلس الثالث من شرح «العقيدة الواسطية».",
@@ -1679,7 +1865,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:36",
+    "lastChecked": "2026-12-01T17:17:43",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "درس من شرح الشيخ صالح الفوزان لكتاب «عمدة الأحكام» لعبد الغني المقدسي، في باب الطهارة والصلاة.",
@@ -1735,7 +1921,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:36",
+    "lastChecked": "2026-12-01T17:17:44",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "درس من شرح الشيخ صالح الفوزان لكتاب «عمدة الأحكام» لعبد الغني المقدسي، في باب الطهارة والصلاة.",
@@ -1791,7 +1977,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:36",
+    "lastChecked": "2026-12-01T17:17:44",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "درس من شرح الشيخ صالح الفوزان لكتاب «عمدة الأحكام» لعبد الغني المقدسي، في باب الطهارة والصلاة.",
@@ -1847,7 +2033,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:36",
+    "lastChecked": "2026-12-01T17:17:44",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "درس من شرح الشيخ صالح الفوزان لكتاب «عمدة الأحكام» لعبد الغني المقدسي، في باب الطهارة والصلاة.",
@@ -1903,7 +2089,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:36",
+    "lastChecked": "2026-12-01T17:17:44",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "درس من شرح الشيخ صالح الفوزان لكتاب «عمدة الأحكام» لعبد الغني المقدسي، في باب الطهارة والصلاة.",
@@ -1959,7 +2145,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:37",
+    "lastChecked": "2026-12-01T17:17:44",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "درس من شرح الشيخ صالح الفوزان لكتاب «عمدة الأحكام» لعبد الغني المقدسي، في باب الطهارة والصلاة.",
@@ -2015,7 +2201,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:37",
+    "lastChecked": "2026-12-01T17:17:44",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "درس من شرح الشيخ صالح الفوزان لكتاب «عمدة الأحكام» لعبد الغني المقدسي، في باب الطهارة والصلاة.",
@@ -2071,7 +2257,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:37",
+    "lastChecked": "2026-12-01T17:17:44",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "درس من شرح الشيخ صالح الفوزان لكتاب «عمدة الأحكام» لعبد الغني المقدسي، في باب الطهارة والصلاة.",
@@ -2127,7 +2313,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:37",
+    "lastChecked": "2026-12-01T17:17:44",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "درس من شرح الشيخ صالح الفوزان لكتاب «عمدة الأحكام» لعبد الغني المقدسي، في باب الطهارة والصلاة.",
@@ -2183,7 +2369,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:37",
+    "lastChecked": "2026-12-01T17:17:44",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "درس من شرح الشيخ صالح الفوزان لكتاب «عمدة الأحكام» لعبد الغني المقدسي، في باب الطهارة والصلاة.",
@@ -2239,7 +2425,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:37",
+    "lastChecked": "2026-12-01T17:17:44",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "درس من شرح الشيخ صالح الفوزان لكتاب «عمدة الأحكام» لعبد الغني المقدسي، في باب الطهارة والصلاة.",
@@ -2295,7 +2481,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:37",
+    "lastChecked": "2026-12-01T17:17:44",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "درس من شرح الشيخ صالح الفوزان لكتاب «عمدة الأحكام» لعبد الغني المقدسي، في باب الطهارة والصلاة.",
@@ -2351,7 +2537,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:37",
+    "lastChecked": "2026-12-01T17:17:44",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "درس من شرح الشيخ صالح الفوزان لكتاب «عمدة الأحكام» لعبد الغني المقدسي، في باب الطهارة والصلاة.",
@@ -2407,7 +2593,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:37",
+    "lastChecked": "2026-12-01T17:17:44",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "درس من شرح الشيخ صالح الفوزان لكتاب «عمدة الأحكام» لعبد الغني المقدسي، في باب الطهارة والصلاة.",
@@ -2463,7 +2649,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:37",
+    "lastChecked": "2026-12-01T17:17:44",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "درس من شرح الشيخ صالح الفوزان لكتاب «عمدة الأحكام» لعبد الغني المقدسي، في باب الطهارة والصلاة.",
@@ -2519,182 +2705,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:37",
+    "lastChecked": "2026-12-01T17:17:44",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
-   "intro": "درس من شرح الشيخ صالح الفوزان لكتاب «عمدة الأحكام» لعبد الغني المقدسي، في باب الطهارة والصلاة.",
-   "focus": "اقرأ الحديث في المتن قبل الدرس ثم استمع لشرح الشيخ.",
-   "terms": [
-    "صفة الصلاة",
-    "عمدة الأحكام"
-   ],
-   "points": [
-    "بيان صفة الصلاة من التكبير إلى التسليم.",
-    "الدرس شرح لأحاديث من عمدة الأحكام.",
-    "الملاحظات من إعداد التطبيق ولا تلخص الدرس."
-   ],
-   "reflect": "ما حكم تعلمته وتريد العمل به؟",
-   "quiz": [
-    {
-     "q": "ما موضوع هذا الدرس؟",
-     "options": [
-      "الزكاة",
-      "صفة الصلاة",
-      "الحج",
-      "البيع"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "من الذي يشرح الكتاب في هذه الدروس؟",
-     "options": [
-      "الشيخ الألباني",
-      "الشيخ البدر",
-      "الشيخ صالح الفوزان",
-      "الشيخ ابن باز"
-     ],
-     "answer": 2
-    }
-   ],
-   "reading": "للتوسع: «عمدة الأحكام» لعبد الغني المقدسي."
-  },
-  {
-   "id": "fiqhu-l17",
-   "courseId": "fiqh-umdat",
-   "module": 3,
-   "number": 17,
-   "title": "عمدة الأحكام: صفة صلاة النبي ﷺ",
-   "video": {
-    "originalTitle": "17 من 64\\شرح عمدة الأحكام (شرح كامل مع أسئلة)\\الصلاة\\صفة صلاة النبي\\صالح الفوزان\\الفقه",
-    "id": "EYkNeUf5xxM",
-    "url": "https://www.youtube.com/watch?v=EYkNeUf5xxM",
-    "channel": "العلامة الدكتور صالح الفوزان",
-    "channelUrl": "https://www.youtube.com/@dralfawzann",
-    "speaker": "العلامة الدكتور صالح الفوزان",
-    "language": "العربية",
-    "published": null,
-    "duration": null,
-    "status": "working",
-    "lastChecked": "2026-12-01T16:23:37",
-    "statusNote": "تم التحقق عبر YouTube oEmbed"
-   },
-   "intro": "درس من شرح الشيخ صالح الفوزان لكتاب «عمدة الأحكام» لعبد الغني المقدسي، في باب الطهارة والصلاة.",
-   "focus": "اقرأ الحديث في المتن قبل الدرس ثم استمع لشرح الشيخ.",
-   "terms": [
-    "صفة الصلاة",
-    "عمدة الأحكام"
-   ],
-   "points": [
-    "قال النبي ﷺ: «صلّوا كما رأيتموني أصلي».",
-    "الدرس شرح لأحاديث من عمدة الأحكام.",
-    "الملاحظات من إعداد التطبيق ولا تلخص الدرس."
-   ],
-   "reflect": "ما حكم تعلمته وتريد العمل به؟",
-   "quiz": [
-    {
-     "q": "ما موضوع هذا الدرس؟",
-     "options": [
-      "البيع",
-      "الحج",
-      "الزكاة",
-      "صفة الصلاة"
-     ],
-     "answer": 3
-    },
-    {
-     "q": "من الذي يشرح الكتاب في هذه الدروس؟",
-     "options": [
-      "الشيخ الألباني",
-      "الشيخ البدر",
-      "الشيخ صالح الفوزان",
-      "الشيخ ابن باز"
-     ],
-     "answer": 2
-    }
-   ],
-   "reading": "للتوسع: «عمدة الأحكام» لعبد الغني المقدسي."
-  },
-  {
-   "id": "fiqhu-l18",
-   "courseId": "fiqh-umdat",
-   "module": 3,
-   "number": 18,
-   "title": "عمدة الأحكام: ترك الجهر بالبسملة",
-   "video": {
-    "originalTitle": "18 من 64\\شرح عمدة الأحكام (شرح كامل مع أسئلة)\\الصلاة\\ترك الجهر بـبسملة\\صالح الفوزان\\الفقه",
-    "id": "C8NDPn_DBYg",
-    "url": "https://www.youtube.com/watch?v=C8NDPn_DBYg",
-    "channel": "العلامة الدكتور صالح الفوزان",
-    "channelUrl": "https://www.youtube.com/@dralfawzann",
-    "speaker": "العلامة الدكتور صالح الفوزان",
-    "language": "العربية",
-    "published": null,
-    "duration": null,
-    "status": "working",
-    "lastChecked": "2026-12-01T16:23:37",
-    "statusNote": "تم التحقق عبر YouTube oEmbed"
-   },
-   "intro": "درس من شرح الشيخ صالح الفوزان لكتاب «عمدة الأحكام» لعبد الغني المقدسي، في باب الطهارة والصلاة.",
-   "focus": "اقرأ الحديث في المتن قبل الدرس ثم استمع لشرح الشيخ.",
-   "terms": [
-    "القراءة في الصلاة",
-    "عمدة الأحكام"
-   ],
-   "points": [
-    "مسألة الجهر بالبسملة في الصلاة وبيان الخلاف فيها.",
-    "الدرس شرح لأحاديث من عمدة الأحكام.",
-    "الملاحظات من إعداد التطبيق ولا تلخص الدرس."
-   ],
-   "reflect": "ما حكم تعلمته وتريد العمل به؟",
-   "quiz": [
-    {
-     "q": "ما موضوع هذا الدرس؟",
-     "options": [
-      "البيع",
-      "الزكاة",
-      "الحج",
-      "القراءة في الصلاة"
-     ],
-     "answer": 3
-    },
-    {
-     "q": "من الذي يشرح الكتاب في هذه الدروس؟",
-     "options": [
-      "الشيخ صالح الفوزان",
-      "الشيخ الألباني",
-      "الشيخ ابن باز",
-      "الشيخ البدر"
-     ],
-     "answer": 0
-    }
-   ],
-   "reading": "للتوسع: «عمدة الأحكام» لعبد الغني المقدسي."
-  },
-  {
-   "id": "fiqhu-l19",
-   "courseId": "fiqh-umdat",
-   "module": 3,
-   "number": 19,
-   "title": "عمدة الأحكام: جامع أحكام الصلاة",
-   "video": {
-    "originalTitle": "19 من 64\\شرح عمدة الأحكام (شرح كامل مع أسئلة)\\الصلاة\\جامع\\صالح الفوزان\\الفقه\\كبار العلماء",
-    "id": "yyTwRlggArA",
-    "url": "https://www.youtube.com/watch?v=yyTwRlggArA",
-    "channel": "العلامة الدكتور صالح الفوزان",
-    "channelUrl": "https://www.youtube.com/@dralfawzann",
-    "speaker": "العلامة الدكتور صالح الفوزان",
-    "language": "العربية",
-    "published": null,
-    "duration": null,
-    "status": "working",
-    "lastChecked": "2026-12-01T16:23:37",
-    "statusNote": "تم التحقق عبر YouTube oEmbed"
-   },
-   "intro": "درس من شرح الشيخ صالح الفوزان لكتاب «عمدة الأحكام» لعبد الغني المقدسي، في باب الطهارة والصلاة.",
-   "focus": "اقرأ الحديث في المتن قبل الدرس ثم استمع لشرح الشيخ.",
-   "terms": [
-    "مسائل في الصلاة",
-    "عمدة الأحكام"
-   ],
-   "points": [
-    "مسائل جامعة 
+   "intro": "درس من شرح الشيخ صالح الفوزان لكتاب «عمدة الأحكام» لعبد الغني المقدسي، في باب الطهارة
