@@ -1,4 +1,175 @@
-19",
+وي أول وصوله.",
+    "آخى بين المهاجرين والأنصار.",
+    "المسجد كان مكان العبادة والتعليم والشورى."
+   ],
+   "reflect": "ما دور المسجد في بناء المجتمع؟",
+   "quiz": [
+    {
+     "q": "ماذا بنى النبي ﷺ أول وصوله المدينة؟",
+     "options": [
+      "قصرًا",
+      "حصنًا",
+      "المسجد النبوي",
+      "سوقًا"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "بين من آخى النبي ﷺ؟",
+     "options": [
+      "اليهود والنصارى",
+      "المهاجرين والأنصار",
+      "قريش وثقيف",
+      "الأوس والخزرج فقط"
+     ],
+     "answer": 1
+    }
+   ],
+   "reading": "للتوسع: «الرحيق المختوم» للمباركفوري، أو «السيرة النبوية» لابن هشام."
+  },
+  {
+   "id": "seerah-l16",
+   "courseId": "seerah-sirgani",
+   "module": 5,
+   "number": 16,
+   "title": "درس 16 | مجتمع المدينة | السيرة النبوية | راغب السرجاني",
+   "video": {
+    "originalTitle": "درس 16 | مجتمع المدينة | السيرة النبوية | راغب السرجاني",
+    "id": "wyQG4Y5G1b4",
+    "url": "https://www.youtube.com/watch?v=wyQG4Y5G1b4",
+    "channel": "أرشيف الشيخ راغب السرجاني",
+    "channelUrl": "https://www.youtube.com/@%D8%A3%D8%B1%D8%B4%D9%8A%D9%81%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%D8%B1%D8%A7%D8%BA%D8%A8%D8%A7%D9%84%D8%B3%D8%B1%D8%AC%D8%A7%D9%86%D9%8A",
+    "speaker": "أرشيف الشيخ راغب السرجاني",
+    "language": "العربية",
+    "published": null,
+    "duration": null,
+    "status": "working",
+    "lastChecked": "2026-12-01T17:17:37",
+    "statusNote": "تم التحقق عبر YouTube oEmbed"
+   },
+   "intro": "وصف مجتمع المدينة بعد الهجرة وفئاته.",
+   "focus": "تعرّف على فئات المجتمع.",
+   "terms": [
+    "المهاجرون",
+    "الأنصار",
+    "المنافقون"
+   ],
+   "points": [
+    "ضم المجتمع المهاجرين والأنصار.",
+    "وجد فيه المنافقون واليهود.",
+    "قام على الأخوة والتعاون."
+   ],
+   "reflect": "كيف تعزز الأخوة بين الناس حولك؟",
+   "quiz": [
+    {
+     "q": "من هم الأنصار؟",
+     "options": [
+      "أهل الحبشة",
+      "أهل الشام",
+      "أهل مكة",
+      "أهل المدينة الذين نصروا النبي ﷺ"
+     ],
+     "answer": 3
+    }
+   ],
+   "reading": "للتوسع: «الرحيق المختوم» للمباركفوري، أو «السيرة النبوية» لابن هشام."
+  },
+  {
+   "id": "seerah-l17",
+   "courseId": "seerah-sirgani",
+   "module": 5,
+   "number": 17,
+   "title": "درس 17 | المشركون والدولة الإسلامية | السيرة النبوية | راغب السرجاني",
+   "video": {
+    "originalTitle": "درس 17 | المشركون والدولة الإسلامية | السيرة النبوية | راغب السرجاني",
+    "id": "gMDMYPnxyKE",
+    "url": "https://www.youtube.com/watch?v=gMDMYPnxyKE",
+    "channel": "أرشيف الشيخ راغب السرجاني",
+    "channelUrl": "https://www.youtube.com/@%D8%A3%D8%B1%D8%B4%D9%8A%D9%81%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%D8%B1%D8%A7%D8%BA%D8%A8%D8%A7%D9%84%D8%B3%D8%B1%D8%AC%D8%A7%D9%86%D9%8A",
+    "speaker": "أرشيف الشيخ راغب السرجاني",
+    "language": "العربية",
+    "published": null,
+    "duration": null,
+    "status": "working",
+    "lastChecked": "2026-12-01T17:17:38",
+    "statusNote": "تم التحقق عبر YouTube oEmbed"
+   },
+   "intro": "علاقة الدولة الجديدة بقريش والمشركين.",
+   "focus": "تتبّع موقف قريش من المسلمين بعد الهجرة.",
+   "terms": [
+    "قريش",
+    "السرايا"
+   ],
+   "points": [
+    "رفضت قريش ترك المسلمين.",
+    "أرسل النبي ﷺ سرايا لاستكشاف الطرق.",
+    "كان هدفها تأمين الدولة."
+   ],
+   "reflect": "كيف يحمي المجتمع نفسه دون عدوان؟",
+   "quiz": [
+    {
+     "q": "لماذا أُرسلت السرايا؟",
+     "options": [
+      "لاستكشاف الطرق وتأمين الدولة",
+      "للصيد",
+      "للتجارة",
+      "للسياحة"
+     ],
+     "answer": 0
+    }
+   ],
+   "reading": "للتوسع: «الرحيق المختوم» للمباركفوري، أو «السيرة النبوية» لابن هشام."
+  },
+  {
+   "id": "seerah-l18",
+   "courseId": "seerah-sirgani",
+   "module": 5,
+   "number": 18,
+   "title": "درس 18 | اليهود والدولة الإسلامية | السيرة النبوية | راغب السرجاني",
+   "video": {
+    "originalTitle": "درس 18 | اليهود والدولة الإسلامية | السيرة النبوية | راغب السرجاني",
+    "id": "_tLTkFmoPQs",
+    "url": "https://www.youtube.com/watch?v=_tLTkFmoPQs",
+    "channel": "أرشيف الشيخ راغب السرجاني",
+    "channelUrl": "https://www.youtube.com/@%D8%A3%D8%B1%D8%B4%D9%8A%D9%81%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%D8%B1%D8%A7%D8%BA%D8%A8%D8%A7%D9%84%D8%B3%D8%B1%D8%AC%D8%A7%D9%86%D9%8A",
+    "speaker": "أرشيف الشيخ راغب السرجاني",
+    "language": "العربية",
+    "published": null,
+    "duration": null,
+    "status": "working",
+    "lastChecked": "2026-12-01T17:17:38",
+    "statusNote": "تم التحقق عبر YouTube oEmbed"
+   },
+   "intro": "علاقة الدولة الجديدة باليهود في المدينة.",
+   "focus": "لاحظ الوثيقة التي نظمت العلاقة.",
+   "terms": [
+    "وثيقة المدينة",
+    "بنو قينقاع",
+    "بنو النضير",
+    "بنو قريظة"
+   ],
+   "points": [
+    "وضع النبي ﷺ وثيقة تنظم التعايش في المدينة.",
+    "من قبائل اليهود: بنو قينقاع وبنو النضير وبنو قريظة.",
+    "نُقضت العهود من بعضهم فترتب عليها أحداث."
+   ],
+   "reflect": "ما أهمية الوفاء بالعهود في المجتمع؟",
+   "quiz": [
+    {
+     "q": "ماذا نظمت وثيقة المدينة؟",
+     "options": [
+      "الصلاة",
+      "الحج",
+      "التجارة فقط",
+      "العلاقة بين سكان المدينة"
+     ],
+     "answer": 3
+    }
+   ],
+   "reading": "للتوسع: «الرحيق المختوم» للمباركفوري، أو «السيرة النبوية» لابن هشام."
+  },
+  {
+   "id": "seerah-l19",
    "courseId": "seerah-sirgani",
    "module": 6,
    "number": 19,
@@ -14,7 +185,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:31",
+    "lastChecked": "2026-12-01T17:17:38",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "التمهيد لغزوة بدر الكبرى.",
@@ -60,7 +231,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:31",
+    "lastChecked": "2026-12-01T17:17:38",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "من هم أهل بدر وكم كان عددهم.",
@@ -106,7 +277,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:31",
+    "lastChecked": "2026-12-01T17:17:38",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "أحداث يوم بدر.",
@@ -162,7 +333,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:31",
+    "lastChecked": "2026-12-01T17:17:38",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "نتائج نصر بدر.",
@@ -209,7 +380,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:31",
+    "lastChecked": "2026-12-01T17:17:38",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "ما حدث بعد غزوة بدر.",
@@ -255,7 +426,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:31",
+    "lastChecked": "2026-12-01T17:17:38",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "الاستعداد لغزوة أحد في السنة الثالثة للهجرة.",
@@ -301,7 +472,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:31",
+    "lastChecked": "2026-12-01T17:17:38",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "أحداث يوم أحد.",
@@ -358,7 +529,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:31",
+    "lastChecked": "2026-12-01T17:17:38",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "التعامل مع مصيبة أحد.",
@@ -404,7 +575,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:31",
+    "lastChecked": "2026-12-01T17:17:38",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "الطريق إلى غزوة الأحزاب.",
@@ -450,7 +621,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:31",
+    "lastChecked": "2026-12-01T17:17:38",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "غزوة الأحزاب والخندق.",
@@ -506,7 +677,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:31",
+    "lastChecked": "2026-12-01T17:17:38",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "حال المسلمين بعد الأحزاب.",
@@ -551,7 +722,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:32",
+    "lastChecked": "2026-12-01T17:17:38",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "التمهيد لعمرة الحديبية في السنة السادسة.",
@@ -598,7 +769,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:32",
+    "lastChecked": "2026-12-01T17:17:38",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "صلح الحديبية وبنوده.",
@@ -654,7 +825,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:32",
+    "lastChecked": "2026-12-01T17:17:38",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "ما بعد الحديبية.",
@@ -700,7 +871,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:32",
+    "lastChecked": "2026-12-01T17:17:39",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "عالمية الإسلام في رسائل النبي ﷺ.",
@@ -746,7 +917,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:32",
+    "lastChecked": "2026-12-01T17:17:39",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "فتح خيبر في السنة السابعة للهجرة.",
@@ -791,7 +962,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:32",
+    "lastChecked": "2026-12-01T17:17:39",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "قوة الإسلام وعمرة القضاء.",
@@ -836,7 +1007,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:32",
+    "lastChecked": "2026-12-01T17:17:39",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "غزوة مؤتة في السنة الثامنة.",
@@ -882,7 +1053,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:32",
+    "lastChecked": "2026-12-01T17:17:39",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "الطريق إلى فتح مكة.",
@@ -928,7 +1099,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:32",
+    "lastChecked": "2026-12-01T17:17:39",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "فتح مكة في رمضان من السنة الثامنة.",
@@ -984,7 +1155,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:32",
+    "lastChecked": "2026-12-01T17:17:39",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "دخول أهل مكة في الإسلام.",
@@ -1030,7 +1201,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:32",
+    "lastChecked": "2026-12-01T17:17:39",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "غزوة حنين.",
@@ -1076,7 +1247,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:32",
+    "lastChecked": "2026-12-01T17:17:39",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "ما بين حنين والطائف.",
@@ -1122,7 +1293,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:32",
+    "lastChecked": "2026-12-01T17:17:39",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "إسلام هوازن.",
@@ -1168,7 +1339,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:32",
+    "lastChecked": "2026-12-01T17:17:39",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "غزوة تبوك في السنة التاسعة.",
@@ -1215,7 +1386,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:32",
+    "lastChecked": "2026-12-01T17:17:39",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "ما بعد تبوك.",
@@ -1261,7 +1432,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:32",
+    "lastChecked": "2026-12-01T17:17:39",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "حجة الوداع في السنة العاشرة.",
@@ -1307,7 +1478,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:32",
+    "lastChecked": "2026-12-01T17:17:39",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "خاتمة السيرة ووفاة النبي ﷺ.",
@@ -1353,7 +1524,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:33",
+    "lastChecked": "2026-12-01T17:17:40",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة الفاتحة فاتحة القرآن، وتُقرأ في كل ركعة من الصلاة.",
@@ -1410,7 +1581,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:33",
+    "lastChecked": "2026-12-01T17:17:40",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة النبأ تتحدث عن النبأ العظيم، وهو البعث بعد الموت.",
@@ -1467,7 +1638,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:33",
+    "lastChecked": "2026-12-01T17:17:40",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة النازعات تذكّر بالبعث وتعرض قصة موسى مع فرعون.",
@@ -1524,7 +1695,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:33",
+    "lastChecked": "2026-12-01T17:17:40",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة عبس نزلت في شأن الأعمى عبد الله بن أم مكتوم رضي الله عنه.",
@@ -1581,7 +1752,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:33",
+    "lastChecked": "2026-12-01T17:17:40",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة التكوير تصوّر مشاهد من يوم القيامة.",
@@ -1638,7 +1809,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:33",
+    "lastChecked": "2026-12-01T17:17:40",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة الانفطار تصف انشقاق السماء وتذكّر بالملائكة الحافظين.",
@@ -1695,7 +1866,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:33",
+    "lastChecked": "2026-12-01T17:17:40",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة المطففين تحذر من التطفيف في الكيل والميزان.",
@@ -1752,7 +1923,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:33",
+    "lastChecked": "2026-12-01T17:17:40",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة الانشقاق تصف انشقاق السماء وتذكّر بتلقي الكتاب باليمين أو الشمال.",
@@ -1809,7 +1980,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:33",
+    "lastChecked": "2026-12-01T17:17:40",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة البروج فيها قصة أصحاب الأخدود الذين ثبتوا على إيمانهم.",
@@ -1866,7 +2037,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:33",
+    "lastChecked": "2026-12-01T17:17:40",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة الطارق تقسم بالسماء والطارق وتذكّر الإنسان بأصل خلقه.",
@@ -1923,7 +2094,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:33",
+    "lastChecked": "2026-12-01T17:17:40",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة الأعلى تبدأ بالأمر بتسبيح اسم الله الأعلى.",
@@ -1980,7 +2151,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:33",
+    "lastChecked": "2026-12-01T17:17:40",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة الغاشية تبدأ بالسؤال عن حديث القيامة وتصف حال أهل الجنة وأهل النار.",
@@ -2037,7 +2208,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:33",
+    "lastChecked": "2026-12-01T17:17:40",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة الفجر فيها القسم بالفجر وقصص عاد وثمود وفرعون وتختم بالنفس المطمئنة.",
@@ -2094,7 +2265,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:33",
+    "lastChecked": "2026-12-01T17:17:41",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة البلد تقسم بالبلد الحرام وتذكّر بطريقي الخير والشر.",
@@ -2151,7 +2322,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:34",
+    "lastChecked": "2026-12-01T17:17:41",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة الشمس تبدأ بأقسام متعددة وفيها قصة ثمود وقوله: ﴿قَدْ أَفْلَحَ مَنْ زَكَّاهَا﴾.",
@@ -2208,7 +2379,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:34",
+    "lastChecked": "2026-12-01T17:17:41",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة الليل تبيّن اختلاف سعي الناس وتعد المنفق المتقي باليسرى.",
@@ -2265,7 +2436,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:34",
+    "lastChecked": "2026-12-01T17:17:41",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة الضحى فيها تسلية للنبي ﷺ: ﴿مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَى﴾.",
@@ -2322,7 +2493,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:34",
+    "lastChecked": "2026-12-01T17:17:41",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة الشرح فيها شرح صدر النبي ﷺ وقوله: ﴿فَإِنَّ مَعَ الْعُسْرِ يُسْرًا﴾.",
@@ -2379,7 +2550,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:34",
+    "lastChecked": "2026-12-01T17:17:41",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة التين تقسم بالتين والزيتون وطور سينين والبلد الأمين، وفيها خلق الإنسان في أحسن تقويم.",
@@ -2436,7 +2607,7 @@
     "published": null,
     "duration": null,
     "status": "working",
-    "lastChecked": "2026-12-01T16:23:34",
+    "lastChecked": "2026-12-01T17:17:41",
     "statusNote": "تم التحقق عبر YouTube oEmbed"
    },
    "intro": "سورة العلق فيها أول ما نزل من القرآن: ﴿اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ﴾.",
@@ -2490,190 +2661,4 @@
     "channelUrl": "https://www.youtube.com/@othmanalkamees",
     "speaker": "Dr. Othman Alkamees - الشيخ الدكتور عثمان الخميس",
     "language": "العربية",
-    "published": null,
-    "duration": null,
-    "status": "working",
-    "lastChecked": "2026-12-01T16:23:34",
-    "statusNote": "تم التحقق عبر YouTube oEmbed"
-   },
-   "intro": "سورة القدر تتحدث عن ليلة القدر وأنها خير من ألف شهر.",
-   "focus": "تتبّع موضوع السورة: نزول القرآن وفضل ليلة القدر.",
-   "terms": [
-    "التفسير",
-    "ليلة القدر",
-    "سورة القدر"
-   ],
-   "points": [
-    "عدد آيات سورة القدر: 5.",
-    "السورة مكية.",
-    "سورة القدر تتحدث عن ليلة القدر وأنها خير من ألف شهر."
-   ],
-   "reflect": "ما الرسالة التي تأخذها لنفسك من سورة القدر؟",
-   "quiz": [
-    {
-     "q": "كم عدد آيات سورة القدر؟",
-     "options": [
-      "3",
-      "15",
-      "5",
-      "8"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "سورة القدر:",
-     "options": [
-      "مكية",
-      "لا يُعرف",
-      "مدنية",
-      "لا مكية ولا مدنية"
-     ],
-     "answer": 0
-    }
-   ],
-   "reading": "للتوسع: «تفسير السعدي» (تيسير الكريم الرحمن) أو «تفسير ابن كثير»."
-  },
-  {
-   "id": "tafsir-l22",
-   "courseId": "tafsir-juz-amma",
-   "module": 5,
-   "number": 22,
-   "title": "22 - تفسير سورة البينة - مفاتح الطلب - عثمان الخميس",
-   "video": {
-    "originalTitle": "22 - تفسير سورة البينة - مفاتح الطلب - عثمان الخميس",
-    "id": "o61T7fXnDSQ",
-    "url": "https://www.youtube.com/watch?v=o61T7fXnDSQ",
-    "channel": "Dr. Othman Alkamees - الشيخ الدكتور عثمان الخميس",
-    "channelUrl": "https://www.youtube.com/@othmanalkamees",
-    "speaker": "Dr. Othman Alkamees - الشيخ الدكتور عثمان الخميس",
-    "language": "العربية",
-    "published": null,
-    "duration": null,
-    "status": "working",
-    "lastChecked": "2026-12-01T16:23:34",
-    "statusNote": "تم التحقق عبر YouTube oEmbed"
-   },
-   "intro": "سورة البينة تتحدث عن أهل الكتاب والمشركين وعن خير البرية.",
-   "focus": "تتبّع موضوع السورة: البيان والإخلاص وجزاء المؤمنين.",
-   "terms": [
-    "التفسير",
-    "البينة",
-    "سورة البينة"
-   ],
-   "points": [
-    "عدد آيات سورة البينة: 8.",
-    "السورة مدنية.",
-    "سورة البينة تتحدث عن أهل الكتاب والمشركين وعن خير البرية."
-   ],
-   "reflect": "ما الرسالة التي تأخذها لنفسك من سورة البينة؟",
-   "quiz": [
-    {
-     "q": "كم عدد آيات سورة البينة؟",
-     "options": [
-      "18",
-      "8",
-      "6",
-      "11"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "سورة البينة:",
-     "options": [
-      "مدنية",
-      "لا يُعرف",
-      "لا مكية ولا مدنية",
-      "مكية"
-     ],
-     "answer": 0
-    }
-   ],
-   "reading": "للتوسع: «تفسير السعدي» (تيسير الكريم الرحمن) أو «تفسير ابن كثير»."
-  },
-  {
-   "id": "tafsir-l23",
-   "courseId": "tafsir-juz-amma",
-   "module": 5,
-   "number": 23,
-   "title": "23 - تفسير سورة الزلزلة - مفاتح الطلب - عثمان الخميس",
-   "video": {
-    "originalTitle": "23 - تفسير سورة الزلزلة - مفاتح الطلب - عثمان الخميس",
-    "id": "f7HPPlZM--g",
-    "url": "https://www.youtube.com/watch?v=f7HPPlZM--g",
-    "channel": "Dr. Othman Alkamees - الشيخ الدكتور عثمان الخميس",
-    "channelUrl": "https://www.youtube.com/@othmanalkamees",
-    "speaker": "Dr. Othman Alkamees - الشيخ الدكتور عثمان الخميس",
-    "language": "العربية",
-    "published": null,
-    "duration": null,
-    "status": "working",
-    "lastChecked": "2026-12-01T16:23:34",
-    "statusNote": "تم التحقق عبر YouTube oEmbed"
-   },
-   "intro": "سورة الزلزلة تصف زلزلة الأرض ووزن الأعمال: ﴿فَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ﴾.",
-   "focus": "تتبّع موضوع السورة: البعث والحساب على الصغير والكبير.",
-   "terms": [
-    "التفسير",
-    "مثقال ذرة",
-    "سورة الزلزلة"
-   ],
-   "points": [
-    "عدد آيات سورة الزلزلة: 8.",
-    "السورة مدنية.",
-    "سورة الزلزلة تصف زلزلة الأرض ووزن الأعمال: ﴿فَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ﴾."
-   ],
-   "reflect": "ما الرسالة التي تأخذها لنفسك من سورة الزلزلة؟",
-   "quiz": [
-    {
-     "q": "كم عدد آيات سورة الزلزلة؟",
-     "options": [
-      "8",
-      "11",
-      "18",
-      "6"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "سورة الزلزلة:",
-     "options": [
-      "مدنية",
-      "لا مكية ولا مدنية",
-      "لا يُعرف",
-      "مكية"
-     ],
-     "answer": 0
-    }
-   ],
-   "reading": "للتوسع: «تفسير السعدي» (تيسير الكريم الرحمن) أو «تفسير ابن كثير»."
-  },
-  {
-   "id": "tafsir-l24",
-   "courseId": "tafsir-juz-amma",
-   "module": 5,
-   "number": 24,
-   "title": "24 - تفسير سورة العاديات - مفاتح الطلب - عثمان الخميس",
-   "video": {
-    "originalTitle": "24 - تفسير سورة العاديات - مفاتح الطلب - عثمان الخميس",
-    "id": "cQCpJoitjSM",
-    "url": "https://www.youtube.com/watch?v=cQCpJoitjSM",
-    "channel": "Dr. Othman Alkamees - الشيخ الدكتور عثمان الخميس",
-    "channelUrl": "https://www.youtube.com/@othmanalkamees",
-    "speaker": "Dr. Othman Alkamees - الشيخ الدكتور عثمان الخميس",
-    "language": "العربية",
-    "published": null,
-    "duration": null,
-    "status": "working",
-    "lastChecked": "2026-12-01T16:23:34",
-    "statusNote": "تم التحقق عبر YouTube oEmbed"
-   },
-   "intro": "سورة العاديات تقسم بالخيل العاديات وتبيّن جحود الإنسان لربه.",
-   "focus": "تتبّع موضوع السورة: كنود الإنسان والحساب.",
-   "terms": [
-    "التفسير",
-    "الخيل العاديات",
-    "سورة العاديات"
-   ],
-   "points": [
-    "عدد آيات سورة العاديات: 11.",
-    "السورة 
+    "publish
