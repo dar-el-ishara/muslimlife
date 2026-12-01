@@ -3,9 +3,9 @@
 <script>
 (async function(){
 var SB='https://bkchgimuzcihcrfgkonl.supabase.co/storage/v1/object/public/muslimlife/';
-var G=[['d',9,25],['q',14,11]];
+var G=[['d',9,1],['q',14,11]];
 function load(t){return new Promise(function(r){var s=document.createElement('script');s.textContent=t;document.head.appendChild(s);r();});}
-async function get(g,i){try{var r=await fetch(SB+(g[2]+i)+'-'+g[0]+i+'.txt');if(r.ok)return await r.text();}catch(e){}return await (await fetch(g[0]+i+'.txt')).text();}
+async function get(g,i){try{var r=await fetch(SB+(g[2]+i)+'-'+g[0]+i+'.txt');if(r.ok)return await r.text();}catch(e){}return await (await fetch((g[0]=='d'?'x':'')+g[0]+i+'.txt')).text();}
 try{
 for(var g of G){var t='';for(var i=0;i<g[1];i++){var x=await get(g,i);t+=x.replace(/\n$/,'');}await load(t);}
 for(var f of ['azkar.js','nawawi.js','app.js']){await new Promise(function(r,j){var s=document.createElement('script');s.src=f;s.onload=r;s.onerror=j;document.body.appendChild(s);});}
