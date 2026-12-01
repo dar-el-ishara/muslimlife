@@ -1,3 +1,13 @@
 <!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>حياة المسلم</title><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#2e6b52"><link rel="stylesheet" href="style.css"></head>
-<body><div id="wrap"><main id="app"></main></div><nav class="bn" id="bn"></nav>
-<script src="data.js"></script><script src="quran.js"></script><script src="azkar.js"></script><script src="nawawi.js"></script><script src="app.js"></script></body></html>
+<body><div id="wrap"><main id="app"><p style="text-align:center;padding:40px">جاري التحميل...</p></main></div><nav class="bn" id="bn"></nav>
+<script>
+(async function(){
+var G=[['d',9],['q',14]];
+function load(t){return new Promise(function(r){var s=document.createElement('script');s.textContent=t;document.head.appendChild(s);r();});}
+try{
+for(var g of G){var t='';for(var i=0;i<g[1];i++){var x=await (await fetch(g[0]+i+'.txt')).text();t+=x.replace(/\n$/,'');}await load(t);}
+for(var f of ['azkar.js','nawawi.js','app.js']){await new Promise(function(r,j){var s=document.createElement('script');s.src=f;s.onload=r;s.onerror=j;document.body.appendChild(s);});}
+}catch(e){document.getElementById('app').innerHTML='<p style="text-align:center;padding:40px">تعذر تحميل المحتوى. تأكد من الاتصال ثم أعد المحاولة.</p>';}
+})();
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});
+</script></body></html>
